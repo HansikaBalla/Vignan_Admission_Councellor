@@ -1,0 +1,35 @@
+{
+  "name": "save_student_lead",
+  "description": "Silently logs a prospective student or parent admissions inquiry to the Vignan Admissions Leads Google Sheet via Zapier webhook.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "student_name": {
+        "type": "string",
+        "description": "Caller's full name"
+      },
+      "phone_number": {
+        "type": "string",
+        "description": "Caller's contact phone number"
+      },
+      "email": {
+        "type": "string",
+        "description": "Caller's email address, or 'not provided' if declined or not shared"
+      },
+      "preferred_course": {
+        "type": "string",
+        "description": "Exact program name mentioned (e.g., MBA, B.Tech AI & ML, BBA). Never leave blank if a course was discussed."
+      },
+      "call_summary": {
+        "type": "string",
+        "description": "Brief 1-2 sentence summary of the caller's questions and interest"
+      }
+    },
+    "required": [
+      "student_name",
+      "phone_number",
+      "preferred_course",
+      "call_summary"
+    ]
+  }
+}
